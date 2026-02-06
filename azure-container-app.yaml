@@ -1,0 +1,21 @@
+name: ai-business-analyst-backend
+location: eastus
+resourceGroup: ai-business-analyst-rg
+
+properties:
+  managedEnvironmentId: /subscriptions/{subscription-id}/resourceGroups/ai-business-analyst-rg/providers/Microsoft.App/managedEnvironments/ai-analyst-env
+  configuration:
+    ingress:
+      external: true
+      targetPort: 8002
+      transport: auto
+  template:
+    containers:
+      - image: {your-registry}.azurecr.io/ai-business-analyst:latest
+        name: backend
+        resources:
+          cpu: 0.5
+          memory: 1Gi
+    scale:
+      minReplicas: 1
+      maxReplicas: 3
