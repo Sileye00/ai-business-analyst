@@ -26,6 +26,8 @@ AI Business Analyst System uses 4 specialized AI agents to automatically:
 
 ## 🏗️ Architecture
 
+![Architecture Diagram](ARCHITECTURE.md)
+
 ### Multi-Agent System
 1. **Data Ingestion Agent** - Connects to business APIs (Stripe, Shopify, etc.)
 2. **Analysis Agent** - Performs trend analysis and forecasting
@@ -52,7 +54,7 @@ AI Business Analyst System uses 4 specialized AI agents to automatically:
 
 1. **Clone repository**
 ```bash
-git clone https://github.com/yourusername/ai-business-analyst.git
+git clone https://github.com/Sileye00/ai-business-analyst.git
 cd ai-business-analyst
 ```
 
@@ -166,7 +168,7 @@ MIT License
 
 ## 👥 Team
 
-Built for Microsoft AI Dev Days Hackathon 2026
+Solo Developer - Built for Microsoft AI Dev Days Hackathon 2026
 
 ## 🙏 Acknowledgments
 

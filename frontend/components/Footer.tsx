@@ -54,7 +54,7 @@ export default function Footer() {
               Feb 10 - Mar 15, 2026
             </p>
             <a 
-              href="https://github.com" 
+              href="https://github.com/Sileye00/ai-business-analyst" 
               target="_blank" 
               rel="noopener noreferrer"
               className="inline-flex items-center text-sm text-blue-600 hover:text-blue-800 font-medium"
